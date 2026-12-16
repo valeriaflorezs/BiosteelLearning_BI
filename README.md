@@ -1,19 +1,32 @@
-# ⚡ Biosteel Learning Hub
+# Biosteel Learning Hub: Power BI Training Portal
 
-Este es un portal de aprendizaje interactivo diseñado para **Biosteel**. La aplicación centraliza recursos educativos, videos y guías de entrenamiento en una interfaz moderna y rápida.
+**English** · [Español](README.es.md)
 
-## 🚀 Tecnologías Utilizadas
+Interactive learning portal built for Biosteel de Colombia to train staff in Power BI. It brings together concept modules, step-by-step guides and practice exercises based on real company areas in one fast, responsive interface.
 
-* **React** - Framework de JavaScript para la interfaz.
-* **Vite** - Herramienta de construcción ultra rápida.
-* **Tailwind CSS** - Framework de diseño para estilos modernos y responsivos.
-* **Lucide React** - Set de iconos elegantes.
-* **Framer Motion / Tailwind Animate** - Para las transiciones y animaciones.
+**Live site:** <https://valeriaflorezs.github.io/BiosteelLearning_BI>
 
-## 📦 Instalación y Configuración
+## Contents
 
-Si deseas ejecutar este proyecto localmente, sigue estos pasos:
+- **Concept modules:** the Power BI ecosystem (Power Query, the DAX tabular engine and Power BI Service), the interface and its three views, data connections (local files, SharePoint and OneDrive, web and APIs) and transformation (applied steps, merge and append, unpivot).
+- **Guides:** connecting and transforming Excel, building relationships, essential DAX measures, time intelligence, effective visuals and professional formatting.
+- **Exercises by area:** billing (monthly sales), accounting (expense analysis), innovation (project tracking), human resources (payroll and turnover) and warehouse (inventory control).
 
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
+## Tech stack
+
+React 19 · Vite · Tailwind CSS · Lucide React · ESLint · GitHub Pages (`gh-pages`)
+
+## Getting started
+
+```bash
+git clone https://github.com/valeriaflorezs/BiosteelLearning_BI.git
+cd BiosteelLearning_BI
+npm install
+npm run dev
+```
+
+Deploy to GitHub Pages with `npm run deploy` (builds and publishes `dist/`).
+
+## Author
+
+**Valeria Florez Sarmiento** · [GitHub](https://github.com/valeriaflorezs)
